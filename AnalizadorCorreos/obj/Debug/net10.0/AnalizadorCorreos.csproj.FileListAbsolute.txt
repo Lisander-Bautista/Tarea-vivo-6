@@ -1,0 +1,14 @@
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\bin\Debug\net10.0\AnalizadorCorreos.exe
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\bin\Debug\net10.0\AnalizadorCorreos.deps.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\bin\Debug\net10.0\AnalizadorCorreos.runtimeconfig.json
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\bin\Debug\net10.0\AnalizadorCorreos.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\bin\Debug\net10.0\AnalizadorCorreos.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\AnalizadorCorreos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\AnalizadorCorreos.AssemblyInfoInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\AnalizadorCorreos.AssemblyInfo.cs
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\AnalizadorCorreos.csproj.CoreCompileInputs.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\AnalizadorCorreos.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\refint\AnalizadorCorreos.dll
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\AnalizadorCorreos.pdb
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\AnalizadorCorreos.genruntimeconfig.cache
+C:\Users\lixan\Documents\Lisander\ITLA\Curso de C# .NET Básico\Tarea en vivo #6\AnalizadorCorreos\obj\Debug\net10.0\ref\AnalizadorCorreos.dll
